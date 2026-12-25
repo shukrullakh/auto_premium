@@ -1,21 +1,19 @@
 # auto_premium
 
-Playwright va SQLite asosida ishlaydigan avtomatlashtirish loyihasi.
 
-## Tarkibi
-- `main.py` — asosiy ishga tushirish fayli
-- `playwright_module.py` — brauzer avtomatizatsiyasi
-- `card_reader.py` — karta/ma'lumot o'qish moduli
-- `database.py` / `db_manager.py` — baza bilan ishlash
-- `stat_logger.py` — statistika va loglar
-- `test_browser.py` — brauzer testi
-- `requirements.txt` — kutubxonalar ro'yxati
+Automation project built with Python, Playwright, and SQLite.
 
-## Ishga tushirish
-```bash
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-python main.py
+## Project Structure
+- `main.py` — main entry point
+- `playwright_module.py` — browser automation logic
+- `card_reader.py` — card/data reading module
+- `database.py` / `db_manager.py` — database schema and queries
+- `stat_logger.py` — statistics and logging
+- `test_browser.py` — browser verification script
+- `requirements.txt` — Python dependencies
 
-
+## Setup & Run
+1. Create a virtual environment: `python3 -m venv venv`
+2. Activate it: `source venv/bin/activate`
+3. Install dependencies: `pip install -r requirements.txt`
+4. Run the app: `python main.py`
