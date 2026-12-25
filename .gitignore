@@ -1,0 +1,25 @@
+# Python & virtual env
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Database & secrets
+*.db
+*.sqlite3
+.env
+.env.*
+
+# Playwright screenshots & logs
+*.png
+*.log
+
+# Backup files
+*.back.py
+
+# macOS & Editors
+.DS_Store
+.vscode/
+.idea/
